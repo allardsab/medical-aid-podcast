@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+	<channel>
+		<title>Daily Immunology Brief</title>
+		<description>A podcast that gives daily a brief overview of the new additions on various immunology topics.</description>
+		<link>https://podcasters.spotify.com/pod/show/allardsab5</link>
+		<generator>Anchor Podcasts</generator>
+		<lastBuildDate>Thu, 03 Dec 2026 20:07:54 GMT</lastBuildDate>
+		<author>Prof. Dr. Allard Sabine</author>
+		<copyright>Prof. Dr. Allard Sabine</copyright>
+		<language>en-gb</language>
+		<atom:link rel="hub" href="https://pubsubhubbub.appspot.com/" />
+		<itunes:author>Prof. Dr. Allard Sabine</itunes:author>
+		<itunes:summary>A podcast that gives daily a brief overview of the new additions on various immunology topics.</itunes:summary>
+		<itunes:type>episodic</itunes:type>
+		<itunes:owner>
+			<itunes:name>Prof. Dr. Allard Sabine</itunes:name>
+			<itunes:email />
+		</itunes:owner>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:category text="Business">
+			<itunes:category text="Non-Profit" />
+		</itunes:category>
+		<itunes:image href="https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47374319/47374319-1796327439061-f26265f64def2.jpg" />
+		<item>
+			<title>03/12/2026 - HIV and infectious diseases briefing</title>
+			<description>&lt;ul&gt;&lt;li&gt;&lt;a href="https://jamanetwork.com/journals/jama/fullarticle/2857482" rel="nofollow"&gt;JAMA: Antiretroviral Drugs for Treatment of HIV Infection in Adults: 2026 Recommendations of the IAS–USA Panel&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://jamanetwork.com/journals/jama/fullarticle/2857481" rel="nofollow"&gt;JAMA: Biomedical Prevention of HIV and Sexually Transmitted Infections: 2026 Recommendations of the IAS–USA Panel&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://cdn.jamanetwork.com/ama/content_public/journal/jama/0/jsc260011supp1_prod_1796050552.96711.pdf" rel="nofollow"&gt;JAMA supplement: recommendations development process for adult HIV treatment recommendations&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://clinicalinfo.hiv.gov/en/guidelines" rel="nofollow"&gt;NIH Clinicalinfo HIV guidelines landing page&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-arv/whats-new" rel="nofollow"&gt;NIH Clinicalinfo: What’s New in the Adult and Adolescent ARV Guidelines&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://pubmed.ncbi.nlm.nih.gov/42682275/" rel="nofollow"&gt;PubMed: Efficacy of dolutegravir or bictegravir-containing therapy in a real-life cohort of people with HIV-1 sub-subtype A6&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43075241/" rel="nofollow"&gt;PubMed: Associations Between Monocyte Activation and Collagen Turnover Biomarkers With Subsequent Clinical Events in People With HIV&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://clinicaltrials.gov/study/NCT06045923" rel="nofollow"&gt;ClinicalTrials.gov study details platform page noting update-posting behavior&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://cdn.clinicaltrials.gov/large-docs/41/NCT05502341/Prot_000.pdf" rel="nofollow"&gt;ClinicalTrials.gov protocol file for bictegravir/lenacapavir complex-regimen study NCT05502341&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://cdn.clinicaltrials.gov/large-docs/08/NCT06333808/Prot_000.pdf" rel="nofollow"&gt;ClinicalTrials.gov protocol file for bictegravir/lenacapavir phase 3 switch study NCT06333808&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;
+</description>
+			<link>https://podcasters.spotify.com/pod/show/allardsab5/episodes/03122026---HIV-and-infectious-diseases-briefing-e3tgpuk</link>
+			<guid isPermaLink="false">43af8268-8c21-4352-809f-a67393d5127d</guid>
+			<dc:creator>Prof. Dr. Allard Sabine</dc:creator>
+			<pubDate>Thu, 03 Dec 2026 19:53:48 GMT</pubDate>
+			<enclosure url="https://github.com/allardsab/medical-aid-podcast/releases/download/2026-12-03/Medical-Aid-03-12-2026.mp3" length="10800841" type="audio/mpeg" />
+			<itunes:summary>&lt;ul&gt;&lt;li&gt;&lt;a href="https://jamanetwork.com/journals/jama/fullarticle/2857482" rel="nofollow"&gt;JAMA: Antiretroviral Drugs for Treatment of HIV Infection in Adults: 2026 Recommendations of the IAS–USA Panel&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://jamanetwork.com/journals/jama/fullarticle/2857481" rel="nofollow"&gt;JAMA: Biomedical Prevention of HIV and Sexually Transmitted Infections: 2026 Recommendations of the IAS–USA Panel&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://cdn.jamanetwork.com/ama/content_public/journal/jama/0/jsc260011supp1_prod_1796050552.96711.pdf" rel="nofollow"&gt;JAMA supplement: recommendations development process for adult HIV treatment recommendations&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://clinicalinfo.hiv.gov/en/guidelines" rel="nofollow"&gt;NIH Clinicalinfo HIV guidelines landing page&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-arv/whats-new" rel="nofollow"&gt;NIH Clinicalinfo: What’s New in the Adult and Adolescent ARV Guidelines&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://pubmed.ncbi.nlm.nih.gov/42682275/" rel="nofollow"&gt;PubMed: Efficacy of dolutegravir or bictegravir-containing therapy in a real-life cohort of people with HIV-1 sub-subtype A6&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43075241/" rel="nofollow"&gt;PubMed: Associations Between Monocyte Activation and Collagen Turnover Biomarkers With Subsequent Clinical Events in People With HIV&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://clinicaltrials.gov/study/NCT06045923" rel="nofollow"&gt;ClinicalTrials.gov study details platform page noting update-posting behavior&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://cdn.clinicaltrials.gov/large-docs/41/NCT05502341/Prot_000.pdf" rel="nofollow"&gt;ClinicalTrials.gov protocol file for bictegravir/lenacapavir complex-regimen study NCT05502341&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://cdn.clinicaltrials.gov/large-docs/08/NCT06333808/Prot_000.pdf" rel="nofollow"&gt;ClinicalTrials.gov protocol file for bictegravir/lenacapavir phase 3 switch study NCT06333808&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;
+</itunes:summary>
+			<itunes:explicit>false</itunes:explicit>
+			<itunes:duration>00:15:00</itunes:duration>
+			<itunes:image href="https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47374319/47374319-1796327439061-f26265f64def2.jpg" />
+			<itunes:season>1</itunes:season>
+			<itunes:episode>1</itunes:episode>
+			<itunes:episodeType>full</itunes:episodeType>
+		</item>
+	<atom:link rel="self" type="application/rss+xml" href="https://allardsab.github.io/medical-aid-podcast/feed.xml" /></channel>
+</rss>
