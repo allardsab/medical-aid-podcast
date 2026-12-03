@@ -1,0 +1,38 @@
+name: Publish podcast feed
+on:
+  push:
+    branches: ['incoming/**']
+permissions:
+  contents: write
+concurrency:
+  group: publish-podcast-feed
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - name: Read queued edition and publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+          DEPLOY_KEY: ${{ secrets.PODCAST_FEED_SSH_KEY }}
+        run: |
+          set -euo pipefail
+          day=${GITHUB_REF_NAME#incoming/}
+          [[ "$day" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]]
+          python3 -c 'from datetime import date; import sys; date.fromisoformat(sys.argv[1])' "$day"
+          export MEDICAL_AID_DATA="$RUNNER_TEMP/medical-aid"
+          folder="$MEDICAL_AID_DATA/episodes/$day"
+          mkdir -p "$folder"
+          git fetch origin "$GITHUB_SHA"
+          git archive FETCH_HEAD:packet | tar -xf - -C "$folder"
+          test -s "$folder/episode.json"
+          mkdir -p ~/.ssh
+          gh api meta --jq '.ssh_keys[] | "github.com " + .' > ~/.ssh/known_hosts
+          printf '%s\n' "$DEPLOY_KEY" > ~/.ssh/podcast
+          chmod 600 ~/.ssh/podcast
+          export GIT_SSH_COMMAND="ssh -o BatchMode=yes -o IdentitiesOnly=yes -i $HOME/.ssh/podcast"
+          python3 publish_feed.py "$day"
