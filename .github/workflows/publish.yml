@@ -15,6 +15,10 @@ jobs:
         with:
           ref: main
           persist-credentials: false
+      - name: E-mail · Start · Openbare MP3 publiceren en RSS-feed bijwerken
+        env:
+          MEDICAL_AID_MAIL_PASSWORD: ${{ secrets.MEDICAL_AID_MAIL_PASSWORD }}
+        run: python3 notify.py "Start · Openbare MP3 publiceren en RSS-feed bijwerken"
       - name: Read queued edition and publish
         env:
           GH_TOKEN: ${{ github.token }}
@@ -36,3 +40,8 @@ jobs:
           chmod 600 ~/.ssh/podcast
           export GIT_SSH_COMMAND="ssh -o BatchMode=yes -o IdentitiesOnly=yes -i $HOME/.ssh/podcast"
           python3 publish_feed.py "$day"
+      - name: E-mail · Workflow mislukt
+        if: failure()
+        env:
+          MEDICAL_AID_MAIL_PASSWORD: ${{ secrets.MEDICAL_AID_MAIL_PASSWORD }}
+        run: python3 notify.py "Workflow mislukt"
