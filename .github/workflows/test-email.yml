@@ -1,0 +1,16 @@
+name: Test Medical Aid email
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Send test email
+        env:
+          MEDICAL_AID_MAIL_PASSWORD: ${{ secrets.MEDICAL_AID_MAIL_PASSWORD }}
+        run: |
+          set -o pipefail
+          python3 notify.py "Testmail vanuit GitHub Actions" | tee "$RUNNER_TEMP/medical-aid-mail.log"
+          grep -Fxq 'SMTP accepted the notification.' "$RUNNER_TEMP/medical-aid-mail.log"

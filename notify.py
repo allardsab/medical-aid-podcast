@@ -28,6 +28,7 @@ def main():
     with smtplib.SMTP_SSL("smtp.gmail.com", 465, timeout=15, context=ssl.create_default_context()) as server:
         server.login(address, password.replace(" ", ""))
         server.send_message(message)
+    print("SMTP accepted the notification.", flush=True)
 
 
 if __name__ == "__main__":
