@@ -40,5 +40,5 @@
 			<itunes:episode>1</itunes:episode>
 			<itunes:episodeType>full</itunes:episodeType>
 		</item>
-	<atom:link rel="self" type="application/rss+xml" href="https://allardsab.github.io/medical-aid-podcast/feed.xml" /></channel>
+	<atom:link rel="self" type="application/rss+xml" href="https://allardsab.github.io/medical-aid-podcast/feed.xml" /><item><title>04-12-2026 · NIH HIV guideline broadens statin use for adults aged 40 to 75</title><description>NIH HIV guideline broadens statin use for adults aged 40 to 75</description><pubDate>Fri, 04 Dec 2026 07:54:31 +0000</pubDate><itunes:duration>900</itunes:duration><guid isPermaLink="false">medical-aid-2026-12-04</guid><enclosure url="https://github.com/allardsab/medical-aid-podcast/releases/download/2026-12-04/Medical-Aid-04-12-2026.mp3" type="audio/mpeg" length="10801133" /></item></channel>
 </rss>
