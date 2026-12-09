@@ -1,6 +1,7 @@
 """Publish public audio first, then update the Spotify-readable feed."""
 import datetime as dt
 from email.utils import format_datetime
+from html import escape
 import json
 import os
 import shutil
@@ -23,6 +24,14 @@ def main():
     folder = Path(os.environ["MEDICAL_AID_DATA"]) / "episodes" / tag
     metadata = json.loads((folder / "episode.json").read_text())
     title = f"{label} · {metadata['title']}"
+    sources = metadata.get("sources") or []
+    links = [
+        f'<li><a href="{escape(source["url"], quote=True)}">{escape(source["label"])}</a></li>'
+        for source in sources if source["url"].startswith("https://")
+    ]
+    description = f"<p>{escape(metadata['title'])}</p>"
+    if links:
+        description += "<ul>" + "".join(links) + "</ul>"
     asset = f"Medical-Aid-{label}.mp3"
     guid = f"medical-aid-{tag}"
     with tempfile.TemporaryDirectory() as tmp:
@@ -54,7 +63,7 @@ def main():
                         os.devnull, url], check=True)
         item = ET.Element("item")
         for key, value in {
-            "title": title, "description": metadata["title"],
+            "title": title, "description": description,
             "pubDate": format_datetime(dt.datetime.now(dt.timezone.utc)),
             f"{{{ITUNES}}}duration": str(round(metadata["seconds"])),
         }.items():
